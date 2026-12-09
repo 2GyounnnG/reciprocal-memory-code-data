@@ -1,0 +1,140 @@
+{
+  "experiment": "n1",
+  "file_prefix": "n1_formal_lower",
+  "start_utc": "2026-12-08T17:51:14Z",
+  "end_utc": "2026-12-08T17:52:28Z",
+  "config": {
+    "stage": "formal",
+    "model": "asym_g2",
+    "seed": 96000000,
+    "start_fraction": 0.5,
+    "repeats": {
+      "10000": 250,
+      "30000": 240,
+      "100000": 200,
+      "300000": 180
+    },
+    "lengths": {
+      "10000": [
+        550,
+        600,
+        630,
+        655,
+        680,
+        705,
+        730,
+        755,
+        780,
+        805,
+        830,
+        855,
+        880,
+        910,
+        950,
+        1000,
+        1050,
+        1125
+      ],
+      "30000": [
+        1350,
+        1450,
+        1530,
+        1570,
+        1610,
+        1650,
+        1690,
+        1730,
+        1770,
+        1810,
+        1850,
+        1890,
+        1930,
+        1970,
+        2010,
+        2080,
+        2200
+      ],
+      "100000": [
+        3300,
+        3500,
+        3675,
+        3775,
+        3875,
+        3975,
+        4075,
+        4175,
+        4275,
+        4375,
+        4475,
+        4575,
+        4675,
+        4800,
+        5000,
+        5250
+      ],
+      "300000": [
+        8150,
+        8700,
+        9000,
+        9175,
+        9350,
+        9525,
+        9700,
+        9875,
+        10050,
+        10225,
+        10400,
+        10575,
+        10750,
+        11000,
+        11550
+      ]
+    },
+    "pilot_run": "n1_fine_pilot_run.json",
+    "largest_pilot_time": 1000000,
+    "estimate_seconds": 93,
+    "estimate_method": "Pilot CPU per parent and arm at matched t0, assume all parents qualify, divide by 11.370 active cores and add 20% and 2 s."
+  },
+  "workers": 12,
+  "wall_seconds": 74.15900695801247,
+  "process_cpu_seconds": 864.810575,
+  "work_seconds": 73.28908987494651,
+  "warmup_seconds": 0.8203399999765679,
+  "work_cpu_seconds": 863.969321,
+  "average_active_cores": 11.788512075592623,
+  "proposals": 4499811070,
+  "frozen_points": 273842872,
+  "proposals_per_work_second": 61398102.741868496,
+  "frozen_points_per_work_second": 3736475.271657204,
+  "total_points_per_work_second": 65134578.0135257,
+  "cells": {
+    "10000": {
+      "attempted": 250,
+      "kept": 165,
+      "parent_cpu_seconds": 1.5015328800000418,
+      "arm_cpu_seconds": 19.196748304999986,
+      "arms": 2970
+    },
+    "30000": {
+      "attempted": 240,
+      "kept": 202,
+      "parent_cpu_seconds": 4.847457833000043,
+      "arm_cpu_seconds": 67.45462277599967,
+      "arms": 3434
+    },
+    "100000": {
+      "attempted": 200,
+      "kept": 190,
+      "parent_cpu_seconds": 13.742597834000023,
+      "arm_cpu_seconds": 200.2127974440001,
+      "arms": 3040
+    },
+    "300000": {
+      "attempted": 180,
+      "kept": 180,
+      "parent_cpu_seconds": 35.74225433200003,
+      "arm_cpu_seconds": 521.1756189690001,
+      "arms": 2700
+    }
+  }
+}

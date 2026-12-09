@@ -1,0 +1,32 @@
+{
+  "decay_comparisons": 3138,
+  "max_decay_step_abs_error": {
+    "1.0": 1.1102230246251565e-16,
+    "2.0": 1.1102230246251565e-16,
+    "0.5": 1.1102230246251565e-16
+  },
+  "historical_mc": 0.9558985287437018,
+  "replay": [
+    {
+      "t0": 10000,
+      "parent_seed": 600000000,
+      "arm_seed": 600000001,
+      "ell": 517,
+      "arm_max_abs_phi_difference": 3.3306690738754696e-16
+    },
+    {
+      "t0": 100000,
+      "parent_seed": 601000000,
+      "arm_seed": 601000001,
+      "ell": 3268,
+      "arm_max_abs_phi_difference": 1.1102230246251565e-16
+    },
+    {
+      "t0": 1000000,
+      "parent_seed": 602000000,
+      "arm_seed": 602000001,
+      "ell": 19975,
+      "arm_max_abs_phi_difference": 2.220446049250313e-16
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "config": {
+    "stage": "formal",
+    "experiment": "h1",
+    "workers": 12,
+    "baseline": false,
+    "seed": 561000000,
+    "pilot_run": "h1_fine_run.json",
+    "estimate_seconds": 1367,
+    "full_estimate_seconds": 1367,
+    "cap_seconds": 4100,
+    "estimated_utc": "2026-12-08T19:31:00Z",
+    "estimate_method": "Cell-specific pilot CPU costs with full retention, observed effective cores, 12-path batch rounding, +20% and 3s.",
+    "fine_decisions": [
+      {
+        "cell": "1.0/3000000",
+        "attempted": 12,
+        "retained": 12,
+        "hit_count": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          7,
+          10,
+          12,
+          12,
+          12,
+          12
+        ],
+        "dropout_ci95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ],
+        "baseline_n": 0,
+        "baseline_crossings": 0,
+        "baseline_ci95": [
+          null,
+          null
+        ],
+        "ell50_pilot": 54039.88254588814,
+        "log_width_pilot": 0.05742942644111483
+      },
+      {
+        "cell": "1.0/10000000",
+        "attempted": 12,
+        "retained": 12,
+        "hit_count": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          5,
+          10,
+          9,
+          12,
+          12,
+          12,
+          12
+        ],
+        "dropout_ci95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ],
+        "baseline_n": 0,
+        "baseline_crossings": 0,
+        "baseline_ci95": [
+          null,
+          null
+        ],
+        "ell50_pilot": 132765.55542619867,
+        "log_width_pilot": 0.06570581741769702
+      }
+    ],
+    "excluded": [],
+    "cells": [
+      {
+        "alpha": 1.0,
+        "t0": 3000000,
+        "radius": 1.0,
+        "repeats": 180,
+        "lengths": [
+          49655,
+          51850,
+          52136,
+          52425,
+          52715,
+          53007,
+          53300,
+          53595,
+          53891,
+          54189,
+          54489,
+          54790,
+          55093,
+          55398,
+          55705,
+          56013,
+          56323,
+          58812
+        ]
+      },
+      {
+        "alpha": 1.0,
+        "t0": 10000000,
+        "radius": 1.0,
+        "repeats": 180,
+        "lengths": [
+          121496,
+          127131,
+          127868,
+          128610,
+          129356,
+          130106,
+          130860,
+          131619,
+          132382,
+          133150,
+          133922,
+          134699,
+          135480,
+          136265,
+          137056,
+          137850,
+          138650,
+          145080
+        ]
+      }
+    ],
+    "proposed_full_cells": [
+      {
+        "alpha": 1.0,
+        "t0": 3000000,
+        "radius": 1.0,
+        "repeats": 180,
+        "lengths": [
+          49655,
+          51850,
+          52136,
+          52425,
+          52715,
+          53007,
+          53300,
+          53595,
+          53891,
+          54189,
+          54489,
+          54790,
+          55093,
+          55398,
+          55705,
+          56013,
+          56323,
+          58812
+        ]
+      },
+      {
+        "alpha": 1.0,
+        "t0": 10000000,
+        "radius": 1.0,
+        "repeats": 180,
+        "lengths": [
+          121496,
+          127131,
+          127868,
+          128610,
+          129356,
+          130106,
+          130860,
+          131619,
+          132382,
+          133150,
+          133922,
+          134699,
+          135480,
+          136265,
+          137056,
+          137850,
+          138650,
+          145080
+        ]
+      }
+    ]
+  },
+  "cells": {
+    "1.0/3000000": {
+      "attempted": 180,
+      "kept": 180,
+      "arms": 3240,
+      "proposals": 35625960852,
+      "frozen_points": 1363628342,
+      "wall_seconds": 297.3680875838036,
+      "work_seconds": 290.8078177080024,
+      "work_cpu_seconds": 3262.913494,
+      "parent_cost": 176.52633268,
+      "arm_cost": 3086.3255341669997,
+      "baseline_cost": 0.0,
+      "baseline_repeats": 0,
+      "baseline_crossings": 0
+    },
+    "1.0/10000000": {
+      "attempted": 180,
+      "kept": 180,
+      "arms": 3240,
+      "proposals": 119310569504,
+      "frozen_points": 4085267624,
+      "wall_seconds": 996.1725457500434,
+      "work_seconds": 990.3769769171486,
+      "work_cpu_seconds": 11336.650941999998,
+      "parent_cost": 595.73442925,
+      "arm_cost": 10740.856884523002,
+      "baseline_cost": 0.0,
+      "baseline_repeats": 0,
+      "baseline_crossings": 0
+    }
+  },
+  "batches": 30,
+  "wall_seconds": 1293.540633333847,
+  "work_seconds": 1281.184794625151,
+  "work_cpu_seconds": 14599.564436,
+  "compiled_seconds": 12.355838708695956,
+  "start_utc": "2026-12-08T19:35:33Z",
+  "end_utc": "2026-12-08T19:57:13Z",
+  "last_invocation": {
+    "start_utc": "2026-12-08T19:55:01Z",
+    "end_utc": "2026-12-08T19:57:13Z",
+    "wall_seconds": 131.70507179095875,
+    "cpu_seconds": 1520.4970899999998
+  }
+}

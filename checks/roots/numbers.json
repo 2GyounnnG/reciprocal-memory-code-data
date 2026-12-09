@@ -1,0 +1,316 @@
+{
+  "status": "数值",
+  "method": "Deterministic bisection, Poisson power series and analytic bounds",
+  "asymmetric_saddle_node_g": 1.3414877450766842,
+  "narrow_single_jump_log_t_threshold_total_width": 25.0,
+  "narrow_single_jump_log_t_threshold_radius": 50.0,
+  "narrow_single_jump_log10_T_at_old_s": 116537.40282409838,
+  "asymmetric_g2": {
+    "params_kplus_kminus_g": [
+      1.2,
+      1,
+      2
+    ],
+    "roots": [
+      -2.2009908460675485,
+      -0.17057330774603485,
+      2.87089608045836
+    ],
+    "root_bracket_drift_residuals": {
+      "-2.3": [
+        0.08561680846544259,
+        0.08561680846544259
+      ],
+      "-2.1": [
+        -0.08444280610830163,
+        -0.08444280610830163
+      ],
+      "-0.2": [
+        -0.03314219242376408,
+        -0.03314219242376408
+      ],
+      "-0.1": [
+        0.08136139826227141,
+        0.08136139826227141
+      ],
+      "2.8": [
+        0.06739083911444665,
+        0.06739083911444665
+      ],
+      "3": [
+        -0.1238562746208343,
+        -0.1238562746208343
+      ]
+    },
+    "slope_peak": 0.08812968261586869,
+    "unit_slope_points": [
+      -1.0951988422451702,
+      1.1823812211901048
+    ],
+    "up": {
+      "m_c": 0.9558985287436876,
+      "q_c": 2.0453212479617786,
+      "y_c": 0.743442616770936
+    },
+    "down": {
+      "m_c": -0.9893670522759705,
+      "q_c": -1.569233909697817,
+      "y_c": 0.8694031799277457
+    },
+    "low_phase": {
+      "j": -2.2009908460675485,
+      "rates": [
+        0.45227312897849703,
+        2.6532639750460456
+      ],
+      "activity": 3.1055371040245427,
+      "sigma_times_log_t": 1.7622534165166321,
+      "frozen_sigma": {
+        "10000": 0.19132259047806707,
+        "100000": 0.15306648861927272,
+        "1000000": 0.12755608274054514
+      },
+      "frozen_sigma_lag_25": {
+        "10000": 0.05798670295885598,
+        "100000": 0.04186167664169328,
+        "1000000": 0.032735459922859124
+      },
+      "frozen_sigma_at_old_s_for_T_1e6": 0.33435775371447407,
+      "radius_1_max_slope": 0.8598335630649664,
+      "strict_derivative_radius_supremum": 1.1057920038223783,
+      "strict_basin_chord_radius_supremum": 2.0304175383215135,
+      "radius_1_5_max_slope": 1.5764134671186292,
+      "radius_1_5_max_chord": 0.683358050266024,
+      "radius_1_5_max_drift_offset": 1.025037075399036,
+      "radius_1_5_edge_restoring_gap": 0.4749629246009639,
+      "narrow_three_sigma_log_t_approx": 264.33801247749483,
+      "narrow_three_sigma_log10_log10_T_at_old_s_approx": 57.03805439942499,
+      "narrow_frozen_continuous_sufficient_loglog_T_at_old_s": 1.1035449048716186e+24,
+      "frozen_exit_bound_on_0_2T_to_0_6T": {
+        "1": {
+          "10000": 1,
+          "100000": 1,
+          "1000000": 1
+        },
+        "1.5": {
+          "10000": 0.13010760609461727,
+          "100000": 0.0007276196092455695,
+          "1000000": 1.5002527197327565e-06
+        }
+      },
+      "training_bound_radius_1_5": {
+        "fixed_noise_margin": 0.23748146230048195,
+        "sufficient_loglog_S": 26.554312334829884,
+        "entropy_coefficient_of_S_for_p_ge_3_over_4": 13.309331329515086,
+        "A_for_old_history": 113.87021469577094,
+        "log_C0_for_freeze": 27.28725824432317
+      }
+    },
+    "high_phase": {
+      "j": 2.87089608045836,
+      "rates": [
+        3.2411365726726338,
+        0.3702404922142737
+      ],
+      "activity": 3.6113770648869075,
+      "sigma_times_log_t": 1.900362350944395,
+      "frozen_sigma": {
+        "10000": 0.2063166650278642,
+        "100000": 0.1650624078450066,
+        "1000000": 0.1375527350392243
+      },
+      "frozen_sigma_lag_25": {
+        "10000": 0.06253115818962342,
+        "100000": 0.045142403182017884,
+        "1000000": 0.035300958985352286
+      },
+      "frozen_sigma_at_old_s_for_T_1e6": 0.36056158606365113,
+      "radius_1_max_slope": 0.31672571618530143,
+      "strict_derivative_radius_supremum": 1.6885148592682553,
+      "strict_basin_chord_radius_supremum": 3.041469388204395,
+      "radius_1_5_max_slope": 0.7520536575646162,
+      "radius_1_5_max_chord": 0.26416592721941257,
+      "radius_1_5_max_drift_offset": 0.39624889082911885,
+      "radius_1_5_edge_restoring_gap": 1.1037511091708812,
+      "narrow_three_sigma_log_t_approx": 285.05435264165925,
+      "narrow_three_sigma_log10_log10_T_at_old_s_approx": 61.536550508688656,
+      "narrow_frozen_continuous_sufficient_loglog_T_at_old_s": 1.283842470310804e+24,
+      "frozen_exit_bound_on_0_2T_to_0_6T": {
+        "1": {
+          "10000": 1,
+          "100000": 1,
+          "1000000": 1
+        },
+        "1.5": {
+          "10000": 0.6336631911016504,
+          "100000": 0.007468410609661745,
+          "1000000": 3.378700846143947e-05
+        }
+      },
+      "training_bound_radius_1_5": {
+        "fixed_noise_margin": 0.5518755545854406,
+        "sufficient_loglog_S": 12.16133537823304,
+        "entropy_coefficient_of_S_for_p_ge_3_over_4": 13.309331329515086,
+        "A_for_old_history": 59.02646322671638,
+        "log_C0_for_freeze": 13.74429653231162
+      }
+    },
+    "narrow_burst_exclusion": {
+      "dt": 0.05,
+      "log_s_interval": [
+        10,
+        1000000000.0
+      ],
+      "endpoint_lower_bounds_log_n_times_p": [
+        5.701788377108231,
+        94945655.64006746
+      ]
+    }
+  },
+  "symmetric_g2": {
+    "params_kplus_kminus_g": [
+      1,
+      1,
+      2
+    ],
+    "roots": [
+      -2.2879814091540185,
+      0.0,
+      2.2879814091540185
+    ],
+    "root_bracket_drift_residuals": {
+      "2.2": [
+        0.07622595045754833,
+        0.07622595045754833
+      ],
+      "2.4": [
+        -0.09966866239188374,
+        -0.09966866239188374
+      ]
+    },
+    "slope_peak": 0.0,
+    "unit_slope_points": [
+      -1.070573097220648,
+      1.070573097220648
+    ],
+    "up": {
+      "m_c": 0.9199884381604178,
+      "q_c": 1.5826807779648342,
+      "y_c": 0.8287909644996184
+    },
+    "down": {
+      "m_c": -0.9199884381604178,
+      "q_c": -1.5826807779648342,
+      "y_c": 0.8287909644996184
+    },
+    "low_phase": {
+      "j": -2.2879814091540185,
+      "rates": [
+        0.37545482987251555,
+        2.663436239026534
+      ],
+      "activity": 3.0388910688990496,
+      "sigma_times_log_t": 1.7432415406073392,
+      "frozen_sigma": {
+        "10000": 0.18925852788938252,
+        "100000": 0.15141514775068582,
+        "1000000": 0.12617995806187532
+      },
+      "frozen_sigma_lag_25": {
+        "10000": 0.05736111983289335,
+        "100000": 0.04141005657717386,
+        "1000000": 0.032382297037173116
+      },
+      "frozen_sigma_at_old_s_for_T_1e6": 0.3307505721006659,
+      "radius_1_max_slope": 0.7315624257556259,
+      "strict_derivative_radius_supremum": 1.2174083119333705,
+      "strict_basin_chord_radius_supremum": 2.2879814091540185,
+      "radius_1_5_max_slope": 1.3903451666727251,
+      "radius_1_5_max_chord": 0.5844952231060717,
+      "radius_1_5_max_drift_offset": 0.8767428346591075,
+      "radius_1_5_edge_restoring_gap": 0.6232571653408925,
+      "narrow_three_sigma_log_t_approx": 261.4862310911008,
+      "narrow_three_sigma_log10_log10_T_at_old_s_approx": 56.418797939572336,
+      "narrow_frozen_continuous_sufficient_loglog_T_at_old_s": 1.0800988634360095e+24,
+      "frozen_exit_bound_on_0_2T_to_0_6T": {
+        "1": {
+          "10000": 1,
+          "100000": 1,
+          "1000000": 1
+        },
+        "1.5": {
+          "10000": 0.11891952861502224,
+          "100000": 0.0006519546548661442,
+          "1000000": 1.3239753655451168e-06
+        }
+      },
+      "training_bound_radius_1_5": {
+        "fixed_noise_margin": 0.31162858267044624,
+        "sufficient_loglog_S": 20.380617663449865,
+        "entropy_coefficient_of_S_for_p_ge_3_over_4": 11.315924655311786,
+        "A_for_old_history": 83.87587348119033,
+        "log_C0_for_freeze": 22.186351928870465
+      }
+    },
+    "high_phase": {
+      "j": 2.2879814091540185,
+      "rates": [
+        2.663436239026534,
+        0.37545482987251555
+      ],
+      "activity": 3.0388910688990496,
+      "sigma_times_log_t": 1.7432415406073392,
+      "frozen_sigma": {
+        "10000": 0.18925852788938252,
+        "100000": 0.15141514775068582,
+        "1000000": 0.12617995806187532
+      },
+      "frozen_sigma_lag_25": {
+        "10000": 0.05736111983289335,
+        "100000": 0.04141005657717386,
+        "1000000": 0.032382297037173116
+      },
+      "frozen_sigma_at_old_s_for_T_1e6": 0.3307505721006659,
+      "radius_1_max_slope": 0.7315624257556259,
+      "strict_derivative_radius_supremum": 1.2174083119333705,
+      "strict_basin_chord_radius_supremum": 2.2879814091540185,
+      "radius_1_5_max_slope": 1.3903451666727251,
+      "radius_1_5_max_chord": 0.5844952231060717,
+      "radius_1_5_max_drift_offset": 0.8767428346591075,
+      "radius_1_5_edge_restoring_gap": 0.6232571653408925,
+      "narrow_three_sigma_log_t_approx": 261.4862310911008,
+      "narrow_three_sigma_log10_log10_T_at_old_s_approx": 56.418797939572336,
+      "narrow_frozen_continuous_sufficient_loglog_T_at_old_s": 1.0800988634360095e+24,
+      "frozen_exit_bound_on_0_2T_to_0_6T": {
+        "1": {
+          "10000": 1,
+          "100000": 1,
+          "1000000": 1
+        },
+        "1.5": {
+          "10000": 0.11891952861502224,
+          "100000": 0.0006519546548661442,
+          "1000000": 1.3239753655451168e-06
+        }
+      },
+      "training_bound_radius_1_5": {
+        "fixed_noise_margin": 0.31162858267044624,
+        "sufficient_loglog_S": 20.380617663449865,
+        "entropy_coefficient_of_S_for_p_ge_3_over_4": 11.315924655311786,
+        "A_for_old_history": 83.87587348119033,
+        "log_C0_for_freeze": 22.186351928870465
+      }
+    },
+    "narrow_burst_exclusion": {
+      "dt": 0.05,
+      "log_s_interval": [
+        10,
+        1000000000.0
+      ],
+      "endpoint_lower_bounds_log_n_times_p": [
+        5.7289711953928215,
+        94945655.66725028
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "formal",
+  "model": "asym_g2",
+  "seed": 96000000,
+  "start_fraction": 0.5,
+  "rep_start": 0,
+  "repeats": {"1000000": 90},
+  "lengths": {
+    "1000000": [20500, 21800, 22300, 22700, 23100, 23500, 23900, 24300, 24700, 25100, 25500, 25900, 26300, 26900, 28200]
+  },
+  "pilot_run": "n1_fine_pilot_run.json",
+  "largest_pilot_time": 1000000,
+  "estimate_seconds": 97,
+  "estimate_method": "Pilot CPU per parent and arm at matched t0, assume all parents qualify, divide by 11.370 active cores and add 20% and 2 s."
+}

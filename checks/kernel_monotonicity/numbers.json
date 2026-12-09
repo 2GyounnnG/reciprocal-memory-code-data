@@ -1,0 +1,143 @@
+{
+  "status": "数值",
+  "method": "bisection and composite Simpson quadrature, Python standard library",
+  "monotonicity": {
+    "v_min": 1.454853718619836,
+    "F_min": 2.4286676830082925,
+    "q_mon": 3.4286676830082925,
+    "stationarity_residual": 0.0
+  },
+  "kernel_integration": {
+    "T": 1000000.0,
+    "z": 0.5,
+    "tail_cutoff_in_log_age": 50.0,
+    "coarse_panels": 8192,
+    "fine_panels": 16384,
+    "rows": [
+      {
+        "q": 0.25,
+        "C_q": -3.2771653835180103,
+        "D_q_at_T": 4.434563174455697,
+        "D_q_at_T_power_z_over_D_q_at_T": 0.723378921598975,
+        "leading_D_q_at_T": 7.711728406887617,
+        "integral_K_q_squared": 0.6304845086716993,
+        "z_power_q": 0.8408964152537145,
+        "max_absolute_change_on_panel_doubling": 8.090415670736206e-09
+      },
+      {
+        "q": 0.5,
+        "C_q": -1.2011961394117305,
+        "D_q_at_T": 6.2326485224270805,
+        "D_q_at_T_power_z_over_D_q_at_T": 0.6507258365474061,
+        "leading_D_q_at_T": 7.4338443776996765,
+        "integral_K_q_squared": 0.7196615012772635,
+        "z_power_q": 0.7071067811865476,
+        "max_absolute_change_on_panel_doubling": 6.7513503676508435e-09
+      },
+      {
+        "q": 1.0,
+        "C_q": 6.024802878812352e-11,
+        "D_q_at_T": 13.815511557964056,
+        "D_q_at_T_power_z_over_D_q_at_T": 0.5000723100501211,
+        "leading_D_q_at_T": 13.815510557964274,
+        "integral_K_q_squared": 1.0000000003057437,
+        "z_power_q": 0.5,
+        "max_absolute_change_on_panel_doubling": 4.583930124368862e-09
+      },
+      {
+        "q": 2.0,
+        "C_q": 1.2775046341448686,
+        "D_q_at_T": 96.71168271994833,
+        "D_q_at_T_power_z_over_D_q_at_T": 0.2599606831172047,
+        "leading_D_q_at_T": 95.43416598861116,
+        "integral_K_q_squared": 3.0689325869387605,
+        "z_power_q": 0.25,
+        "max_absolute_change_on_panel_doubling": 1.912170422002646e-09
+      },
+      {
+        "q": 3.0,
+        "C_q": 3.6121342500195395,
+        "D_q_at_T": 882.5934260746557,
+        "D_q_at_T_power_z_over_D_q_at_T": 0.12860432977424152,
+        "leading_D_q_at_T": 878.9811518707816,
+        "integral_K_q_squared": 27.701866810390396,
+        "z_power_q": 0.125,
+        "max_absolute_change_on_panel_doubling": 7.339799878991471e-10
+      }
+    ]
+  },
+  "models_g_2_phi_0_1": {
+    "asymmetric": {
+      "k_plus_0": 1.2,
+      "k_minus_0": 1.0,
+      "roots": {
+        "j_1": -2.2009908460675485,
+        "j_u": -0.17057330774603474,
+        "j_2": 2.87089608045836
+      },
+      "up": {
+        "m_c": 0.9558985287436876,
+        "y": 0.743442616770936
+      },
+      "down": {
+        "m_c": -0.9893670522759703,
+        "y": 0.8694031799277459
+      }
+    },
+    "symmetric": {
+      "k_plus_0": 1.0,
+      "k_minus_0": 1.0,
+      "roots": {
+        "j_1": -2.2879814091540185,
+        "j_u": 0.0,
+        "j_2": 2.2879814091540185
+      },
+      "up": {
+        "m_c": 0.9199884381604176,
+        "y": 0.8287909644996184
+      },
+      "down": {
+        "m_c": -0.9199884381604176,
+        "y": 0.8287909644996184
+      }
+    }
+  },
+  "secant_exponents_y_power_one_over_q": [
+    {
+      "q": 0.25,
+      "asymmetric_up": 0.30548494431421486,
+      "asymmetric_down": 0.5713271956485105,
+      "symmetric_up": 0.4718240030750424,
+      "symmetric_down": 0.4718240030750424
+    },
+    {
+      "q": 0.5,
+      "asymmetric_up": 0.5527069244312168,
+      "asymmetric_down": 0.7558618892684764,
+      "symmetric_up": 0.6868944628362078,
+      "symmetric_down": 0.6868944628362078
+    },
+    {
+      "q": 1.0,
+      "asymmetric_up": 0.743442616770936,
+      "asymmetric_down": 0.8694031799277459,
+      "symmetric_up": 0.8287909644996184,
+      "symmetric_down": 0.8287909644996184
+    },
+    {
+      "q": 2.0,
+      "asymmetric_up": 0.8622311852229285,
+      "asymmetric_down": 0.9324179212819463,
+      "symmetric_up": 0.9103795716620724,
+      "symmetric_down": 0.9103795716620724
+    },
+    {
+      "q": 3.0,
+      "asymmetric_up": 0.9059046403324424,
+      "asymmetric_down": 0.9544219265652562,
+      "symmetric_up": 0.9393230997067565,
+      "symmetric_down": 0.9393230997067565
+    }
+  ],
+  "event_scope": "For q<1 these values apply to switching with sufficient time exceptions. Strict joint costs have exponent 1."
+}

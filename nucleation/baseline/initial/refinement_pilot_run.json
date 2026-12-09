@@ -1,0 +1,44 @@
+{
+  "experiment": "n1",
+  "file_prefix": "n1_refine_pilot",
+  "start_utc": "2026-12-08T17:55:17Z",
+  "end_utc": "2026-12-08T17:55:20Z",
+  "config": {
+    "stage": "pilot",
+    "model": "asym_g2",
+    "seed": 106000000,
+    "start_fraction": 0.5,
+    "arm_seed_offset": 30,
+    "repeats": {
+      "1000000": 12
+    },
+    "lengths": {
+      "1000000": [
+        22900,
+        23700,
+        24500
+      ]
+    }
+  },
+  "workers": 12,
+  "wall_seconds": 3.7500530410325155,
+  "process_cpu_seconds": 31.747677000000003,
+  "work_seconds": 2.9417633750708774,
+  "warmup_seconds": 0.8076369999907911,
+  "work_cpu_seconds": 30.987405,
+  "average_active_cores": 10.53361574305867,
+  "proposals": 149337657,
+  "frozen_points": 21182641,
+  "proposals_per_work_second": 50764673.41510835,
+  "frozen_points_per_work_second": 7200661.065912426,
+  "total_points_per_work_second": 57965334.48102078,
+  "cells": {
+    "1000000": {
+      "attempted": 12,
+      "kept": 12,
+      "parent_cpu_seconds": 7.486685541,
+      "arm_cpu_seconds": 23.480777455,
+      "arms": 36
+    }
+  }
+}

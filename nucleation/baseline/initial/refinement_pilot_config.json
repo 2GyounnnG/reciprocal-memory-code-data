@@ -1,0 +1,9 @@
+{
+  "stage": "pilot",
+  "model": "asym_g2",
+  "seed": 106000000,
+  "start_fraction": 0.5,
+  "arm_seed_offset": 30,
+  "repeats": {"1000000": 12},
+  "lengths": {"1000000": [22900, 23700, 24500]}
+}

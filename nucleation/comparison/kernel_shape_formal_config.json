@@ -1,0 +1,426 @@
+{
+  "block": "E5",
+  "stage": "formal",
+  "seed": 891700000,
+  "workers": 12,
+  "cells": [
+    {
+      "variant": "q2",
+      "model": "baseline",
+      "q": 2.0,
+      "t0": 1000000,
+      "y": 0.743442616770936,
+      "ell_star": 165545.3938416804,
+      "seed_index": 0,
+      "repeats": 180,
+      "lengths": [
+        108033,
+        111743,
+        112435,
+        113131,
+        113831,
+        114536,
+        115245,
+        115959,
+        116677,
+        117399,
+        118126,
+        118858,
+        119594,
+        120334,
+        124467
+      ],
+      "coarse_retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "coarse_hits": [
+        0,
+        0,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "wall_estimate_seconds": 91.67205738561245
+    },
+    {
+      "variant": "q2",
+      "model": "baseline",
+      "q": 2.0,
+      "t0": 100000,
+      "y": 0.743442616770936,
+      "ell_star": 23827.125689483924,
+      "seed_index": 1,
+      "repeats": 180,
+      "lengths": [
+        14605,
+        15169,
+        15275,
+        15381,
+        15488,
+        15595,
+        15704,
+        15813,
+        15923,
+        16034,
+        16145,
+        16258,
+        16371,
+        16485,
+        17122
+      ],
+      "coarse_retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "coarse_hits": [
+        0,
+        2,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "wall_estimate_seconds": 10.044421754279002
+    },
+    {
+      "variant": "q2",
+      "model": "baseline",
+      "q": 2.0,
+      "t0": 10000,
+      "y": 0.743442616770936,
+      "ell_star": 3497.4916450960786,
+      "seed_index": 2,
+      "repeats": 180,
+      "lengths": [
+        1933,
+        2043,
+        2063,
+        2084,
+        2105,
+        2127,
+        2148,
+        2170,
+        2192,
+        2215,
+        2237,
+        2260,
+        2283,
+        2306,
+        2437
+      ],
+      "coarse_retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "coarse_hits": [
+        0,
+        18,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "wall_estimate_seconds": 1.17075239254637
+    }
+  ],
+  "planned_utc": "2026-12-08T23:15:58.671Z",
+  "estimate_seconds": 107,
+  "block_budget_seconds": 1500,
+  "full_estimate_seconds": 107,
+  "pilot_runs": [
+    "e5_coarse_run.json",
+    "e5_fine_run.json"
+  ],
+  "estimate_method": "Fine-pilot mean parent CPU + all attempts assigned full branches; scale branch CPU by min(t0,100 ell), divide by measured effective CPUs, add 20% and 4 s.",
+  "fine_decisions": [
+    {
+      "cell": "q2/1000000",
+      "retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "hits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "ell50_pilot": 115958.98082656432,
+      "W_pilot": null
+    },
+    {
+      "cell": "q2/100000",
+      "retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "hits": [
+        0,
+        0,
+        1,
+        5,
+        11,
+        17,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "ell50_pilot": 15813.182319460806,
+      "W_pilot": 0.06116004908344783
+    },
+    {
+      "cell": "q2/10000",
+      "retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "hits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        9,
+        16,
+        17,
+        24
+      ],
+      "ell50_pilot": 2170.259313706128,
+      "W_pilot": 0.08921988679463201
+    }
+  ],
+  "excluded": [
+    {
+      "cell": "q0p5/1000000",
+      "retention": {
+        "count": 0,
+        "n": 24,
+        "fraction": 0.0,
+        "wilson95": [
+          1.3877787807814457e-17,
+          0.13797620467498017
+        ]
+      },
+      "reason": "retention < 20%"
+    },
+    {
+      "cell": "q0p5/100000",
+      "retention": {
+        "count": 0,
+        "n": 24,
+        "fraction": 0.0,
+        "wilson95": [
+          1.3877787807814457e-17,
+          0.13797620467498017
+        ]
+      },
+      "reason": "retention < 20%"
+    },
+    {
+      "cell": "q0p5/10000",
+      "retention": {
+        "count": 0,
+        "n": 24,
+        "fraction": 0.0,
+        "wilson95": [
+          1.3877787807814457e-17,
+          0.13797620467498017
+        ]
+      },
+      "reason": "retention < 20%"
+    }
+  ],
+  "budget_cuts": [],
+  "proposed_full_cells": [
+    {
+      "variant": "q2",
+      "model": "baseline",
+      "q": 2.0,
+      "t0": 1000000,
+      "y": 0.743442616770936,
+      "ell_star": 165545.3938416804,
+      "seed_index": 0,
+      "repeats": 180,
+      "lengths": [
+        108033,
+        111743,
+        112435,
+        113131,
+        113831,
+        114536,
+        115245,
+        115959,
+        116677,
+        117399,
+        118126,
+        118858,
+        119594,
+        120334,
+        124467
+      ],
+      "coarse_retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "coarse_hits": [
+        0,
+        0,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "wall_estimate_seconds": 91.67205738561245
+    },
+    {
+      "variant": "q2",
+      "model": "baseline",
+      "q": 2.0,
+      "t0": 100000,
+      "y": 0.743442616770936,
+      "ell_star": 23827.125689483924,
+      "seed_index": 1,
+      "repeats": 180,
+      "lengths": [
+        14605,
+        15169,
+        15275,
+        15381,
+        15488,
+        15595,
+        15704,
+        15813,
+        15923,
+        16034,
+        16145,
+        16258,
+        16371,
+        16485,
+        17122
+      ],
+      "coarse_retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "coarse_hits": [
+        0,
+        2,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "wall_estimate_seconds": 10.044421754279002
+    },
+    {
+      "variant": "q2",
+      "model": "baseline",
+      "q": 2.0,
+      "t0": 10000,
+      "y": 0.743442616770936,
+      "ell_star": 3497.4916450960786,
+      "seed_index": 2,
+      "repeats": 180,
+      "lengths": [
+        1933,
+        2043,
+        2063,
+        2084,
+        2105,
+        2127,
+        2148,
+        2170,
+        2192,
+        2215,
+        2237,
+        2260,
+        2283,
+        2306,
+        2437
+      ],
+      "coarse_retention": {
+        "count": 24,
+        "n": 24,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1.0
+        ]
+      },
+      "coarse_hits": [
+        0,
+        18,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "wall_estimate_seconds": 1.17075239254637
+    }
+  ]
+}

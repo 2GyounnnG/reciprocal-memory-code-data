@@ -1,0 +1,22 @@
+{
+  "r_prime_sign_left": -1,
+  "r_prime_sign_right": 1,
+  "root_bracket": [
+    1.3698748078065193,
+    1.3898748078065193
+  ],
+  "signed_intervals": 880,
+  "r_prime_numerator_derivative_interval": [
+    5.558740280913486,
+    12.536286633125387
+  ],
+  "rate_and_root_checks": {
+    "interval_radius": 8.0,
+    "interval_count": 32000,
+    "derivative_lower_bound": 1.422325741437286e-06,
+    "rate_lower_bound": 0.3678795239701967,
+    "tail_relative_derivative_bound": 2.9479900533024366e-70,
+    "tail_max_drift_perturbation": 1.1786356845426014e-78,
+    "Gaussian_bracket_lower_bound": 0.63
+  }
+}

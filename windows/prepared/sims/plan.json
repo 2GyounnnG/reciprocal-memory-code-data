@@ -1,0 +1,155 @@
+{
+  "agent": "OpenCode Codex",
+  "model": "openai/gpt-6.2-sol-fast",
+  "limits_seconds": {
+    "pilot": 200,
+    "a": 600,
+    "b": 2200,
+    "total": 3000
+  },
+  "source_paths": 512,
+  "source_span_formula": "max(1000,500*M)",
+  "burn_minimum": "3*M",
+  "source_preparation": "deterministic lattice history, original-rate burn, survive and return to A",
+  "source_end": "first B, or first A at/after span",
+  "repeats": 8,
+  "particles": 4096,
+  "interfaces": 8,
+  "retry_particles": 8192,
+  "retry_interfaces": 16,
+  "seed_stride_per_repeat": 100000,
+  "pilot_estimate_a_seconds": 324.9511510012671,
+  "pilot_estimate_formula": "5.802699125022627 / 2 * 8 * 14",
+  "a_order": [
+    {
+      "kernel": "recip",
+      "model": 1,
+      "direction": 0,
+      "M": 10,
+      "seed": 1600000000
+    },
+    {
+      "kernel": "recip",
+      "model": 1,
+      "direction": 0,
+      "M": 14,
+      "seed": 1610000000
+    },
+    {
+      "kernel": "recip",
+      "model": 1,
+      "direction": 0,
+      "M": 20,
+      "seed": 1620000000
+    },
+    {
+      "kernel": "recip",
+      "model": 1,
+      "direction": 0,
+      "M": 28,
+      "seed": 1630000000
+    },
+    {
+      "kernel": "recip",
+      "model": 1,
+      "direction": 0,
+      "M": 40,
+      "seed": 1640000000
+    },
+    {
+      "kernel": "recip",
+      "model": 0,
+      "direction": 0,
+      "M": 10,
+      "seed": 1650000000
+    },
+    {
+      "kernel": "recip",
+      "model": 0,
+      "direction": 0,
+      "M": 20,
+      "seed": 1660000000
+    },
+    {
+      "kernel": "recip",
+      "model": 0,
+      "direction": 0,
+      "M": 28,
+      "seed": 1670000000
+    },
+    {
+      "kernel": "recip",
+      "model": 0,
+      "direction": 1,
+      "M": 10,
+      "seed": 1680000000
+    },
+    {
+      "kernel": "recip",
+      "model": 0,
+      "direction": 1,
+      "M": 20,
+      "seed": 1690000000
+    },
+    {
+      "kernel": "equal",
+      "model": 1,
+      "direction": 0,
+      "M": 8,
+      "seed": 1700000000
+    },
+    {
+      "kernel": "equal",
+      "model": 1,
+      "direction": 0,
+      "M": 12,
+      "seed": 1710000000
+    },
+    {
+      "kernel": "equal",
+      "model": 1,
+      "direction": 0,
+      "M": 16,
+      "seed": 1720000000
+    },
+    {
+      "kernel": "equal",
+      "model": 1,
+      "direction": 0,
+      "M": 24,
+      "seed": 1730000000
+    }
+  ],
+  "b_recip_sym_required": [
+    56,
+    80,
+    113,
+    160
+  ],
+  "b_seed_start": 1750000000,
+  "b_seed_stride_per_cell": 10000000,
+  "b_estimate_required_seconds": 898.6885896241808,
+  "b_estimate_formula": "pilot56_wall*8*sum((M/56)^2 for M in [56,80,113,160])+sym24_equal_wall*sum(M/24 for M in [32,40,48])+200 analysis allowance",
+  "b_equal_sym_required": [
+    32,
+    40,
+    48
+  ],
+  "b_recip_sym_optional": [
+    226,
+    320
+  ],
+  "b_equal_sym_optional": [
+    56,
+    64
+  ],
+  "b_recip_asym_optional": [
+    40,
+    56,
+    80
+  ],
+  "b_equal_asym_optional": [
+    16,
+    24
+  ]
+}

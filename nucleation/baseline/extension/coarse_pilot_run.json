@@ -1,0 +1,85 @@
+{
+  "config": {
+    "stage": "pilot",
+    "experiment": "h1",
+    "seed": 411000000,
+    "cells": [
+      {
+        "alpha": 1.0,
+        "t0": 3000000,
+        "radius": 1.0,
+        "repeats": 12,
+        "lengths": [
+          32000,
+          48000,
+          56000,
+          64000,
+          88000,
+          112000
+        ]
+      },
+      {
+        "alpha": 1.0,
+        "t0": 10000000,
+        "radius": 1.0,
+        "repeats": 12,
+        "lengths": [
+          80000,
+          110000,
+          125000,
+          140000,
+          170000,
+          220000
+        ]
+      }
+    ],
+    "workers": 12,
+    "baseline": false,
+    "start_utc": "2026-12-08T19:26:54Z"
+  },
+  "cells": {
+    "1.0/3000000": {
+      "attempted": 12,
+      "kept": 12,
+      "arms": 72,
+      "proposals": 832002742,
+      "frozen_points": 70297109,
+      "wall_seconds": 6.8836710000177845,
+      "work_seconds": 6.211147500085644,
+      "work_cpu_seconds": 72.145912,
+      "parent_cost": 10.809171500000001,
+      "arm_cost": 61.33292070500001,
+      "baseline_cost": 0.0,
+      "baseline_repeats": 0,
+      "baseline_crossings": 0
+    },
+    "1.0/10000000": {
+      "attempted": 12,
+      "kept": 12,
+      "arms": 72,
+      "proposals": 2707340560,
+      "frozen_points": 216706724,
+      "wall_seconds": 20.032901874976233,
+      "work_seconds": 20.032901874976233,
+      "work_cpu_seconds": 235.72437000000002,
+      "parent_cost": 35.2444735,
+      "arm_cost": 200.47692766299997,
+      "baseline_cost": 0.0,
+      "baseline_repeats": 0,
+      "baseline_crossings": 0
+    }
+  },
+  "batches": 2,
+  "wall_seconds": 26.916572874994017,
+  "work_seconds": 26.244049375061877,
+  "work_cpu_seconds": 307.87028200000003,
+  "compiled_seconds": 0.6725234999321401,
+  "start_utc": "2026-12-08T19:26:55Z",
+  "end_utc": "2026-12-08T19:27:22Z",
+  "last_invocation": {
+    "start_utc": "2026-12-08T19:26:55Z",
+    "end_utc": "2026-12-08T19:27:22Z",
+    "wall_seconds": 26.921962832915597,
+    "cpu_seconds": 308.544787
+  }
+}

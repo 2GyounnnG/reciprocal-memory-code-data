@@ -1,0 +1,25 @@
+model,kernel,M,alpha,direction,paths,ratio_of_mean_capped_times,paired_bootstrap_lo,paired_bootstrap_hi,sim_censored,occupation_censored,horizon
+asym,reciprocal,10,0.6,1to2,8,0.7226890756302521,0.0,1.2647058823529411,0,0,5000; right censoring replaced by horizon
+asym,reciprocal,10,0.6,2to1,8,1.001072632546736,1.0003309195670793,1.0028597061792082,2,2,5000; right censoring replaced by horizon
+asym,reciprocal,10,0.8,1to2,8,0.773109243697479,0.0,1.3529411764705883,0,0,5000; right censoring replaced by horizon
+asym,reciprocal,10,0.8,2to1,8,1.0020431096128308,1.000694160155207,1.0052944636904373,2,2,5000; right censoring replaced by horizon
+sym,reciprocal,10,0.6,1to2,8,0.5149906756562903,0.11665949203616013,1.0210361067503924,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,10,0.6,2to1,8,0.9976708074534162,0.726027397260274,1.031782945736434,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,10,0.8,1to2,8,1.013627886960264,1.0077513054830287,1.0323450134770888,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,10,0.8,2to1,8,1.0131987577639752,0.7234468937875751,1.0522292993630573,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,14,0.6,1to2,8,1.015679040811621,1.008558871154291,1.0355971896955503,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,14,0.6,2to1,8,1.0164158686730507,1.0078208318521151,1.0403458213256485,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,14,0.8,1to2,8,1.0276688955499194,1.0159257962898145,1.0543052837573386,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,14,0.8,2to1,8,1.0218878248974008,1.0099537859936012,1.05933014354067,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,20,0.6,1to2,8,1.0062016983112299,1.0037394213737454,1.0833333333333333,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,20,0.6,2to1,8,1.0056317154501668,0.9942661949493717,1.0167378917378918,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,20,0.8,1to2,8,1.0091594313519703,1.0055107262349932,1.1145833333333333,0,0,5000; right censoring replaced by horizon
+sym,reciprocal,20,0.8,2to1,8,1.010003705075954,0.9989396670554554,1.0251964237334055,0,0,5000; right censoring replaced by horizon
+sym,uniform,8,0.6,1to2,8,0.9864513734224202,0.0,1.000361358708745,0,0,5000; right censoring replaced by horizon
+sym,uniform,8,0.6,2to1,8,1.0075400565504242,1.0026118959990502,1.0210526315789474,0,0,5000; right censoring replaced by horizon
+sym,uniform,8,0.8,1to2,8,0.9879361544172235,0.0,1.0019306510155224,0,0,5000; right censoring replaced by horizon
+sym,uniform,8,0.8,2to1,8,1.009660697455231,1.0037196845707483,1.0265855221012172,0,0,5000; right censoring replaced by horizon
+sym,uniform,12,0.6,1to2,8,1.0002709292874559,0.9998000399920016,1.001577367323055,3,3,5000; right censoring replaced by horizon
+sym,uniform,12,0.6,2to1,8,1.0006333830104321,0.9987736748875868,1.0017296211571725,1,1,5000; right censoring replaced by horizon
+sym,uniform,12,0.8,1to2,8,1.000421445558265,0.9998000399920016,1.002442623785049,3,3,5000; right censoring replaced by horizon
+sym,uniform,12,0.8,2to1,8,1.0011922503725783,0.9991432855001071,1.0030101053536873,1,1,5000; right censoring replaced by horizon

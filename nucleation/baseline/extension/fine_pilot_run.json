@@ -1,0 +1,148 @@
+{
+  "config": {
+    "stage": "pilot",
+    "experiment": "h1",
+    "workers": 12,
+    "seed": 471000000,
+    "baseline": false,
+    "start_utc": "2026-12-08T19:30:03Z",
+    "cells": [
+      {
+        "alpha": 1.0,
+        "t0": 3000000,
+        "radius": 1.0,
+        "repeats": 12,
+        "lengths": [
+          44432,
+          47893,
+          48909,
+          49947,
+          51007,
+          52090,
+          53195,
+          54324,
+          55477,
+          56654,
+          57857,
+          59084,
+          63686
+        ]
+      },
+      {
+        "alpha": 1.0,
+        "t0": 10000000,
+        "radius": 1.0,
+        "repeats": 12,
+        "lengths": [
+          109928,
+          118490,
+          121004,
+          123572,
+          126195,
+          128873,
+          131608,
+          134401,
+          137253,
+          140166,
+          143141,
+          146178,
+          157563
+        ]
+      }
+    ],
+    "coarse_decisions": [
+      {
+        "cell": "1.0/3000000",
+        "attempted": 12,
+        "retained": 12,
+        "hit_count": [
+          0,
+          0,
+          9,
+          12,
+          12,
+          12
+        ],
+        "dropout_ci95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ],
+        "baseline_n": 0,
+        "baseline_crossings": 0,
+        "baseline_ci95": [
+          null,
+          null
+        ]
+      },
+      {
+        "cell": "1.0/10000000",
+        "attempted": 12,
+        "retained": 12,
+        "hit_count": [
+          0,
+          0,
+          1,
+          12,
+          12,
+          12
+        ],
+        "dropout_ci95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ],
+        "baseline_n": 0,
+        "baseline_crossings": 0,
+        "baseline_ci95": [
+          null,
+          null
+        ]
+      }
+    ],
+    "coarse_exclusions": []
+  },
+  "cells": {
+    "1.0/3000000": {
+      "attempted": 12,
+      "kept": 12,
+      "arms": 156,
+      "proposals": 1733768481,
+      "frozen_points": 80879700,
+      "wall_seconds": 13.554755001096055,
+      "work_seconds": 12.75161066709552,
+      "work_cpu_seconds": 146.980692,
+      "parent_cost": 10.760528876999999,
+      "arm_cost": 136.215412412,
+      "baseline_cost": 0.0,
+      "baseline_repeats": 0,
+      "baseline_crossings": 0
+    },
+    "1.0/10000000": {
+      "attempted": 12,
+      "kept": 12,
+      "arms": 156,
+      "proposals": 5805424469,
+      "frozen_points": 248118485,
+      "wall_seconds": 43.06753900006879,
+      "work_seconds": 43.06753900006879,
+      "work_cpu_seconds": 499.625681,
+      "parent_cost": 35.182326252,
+      "arm_cost": 464.440165952,
+      "baseline_cost": 0.0,
+      "baseline_repeats": 0,
+      "baseline_crossings": 0
+    }
+  },
+  "batches": 2,
+  "wall_seconds": 56.622294001164846,
+  "work_seconds": 55.81914966716431,
+  "work_cpu_seconds": 646.606373,
+  "compiled_seconds": 0.8031443340005353,
+  "start_utc": "2026-12-08T19:30:03Z",
+  "end_utc": "2026-12-08T19:31:00Z",
+  "last_invocation": {
+    "start_utc": "2026-12-08T19:30:03Z",
+    "end_utc": "2026-12-08T19:31:00Z",
+    "wall_seconds": 56.626972124911845,
+    "cpu_seconds": 647.366634
+  }
+}

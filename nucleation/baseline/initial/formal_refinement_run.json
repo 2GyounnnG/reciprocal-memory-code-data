@@ -1,0 +1,48 @@
+{
+  "experiment": "n1",
+  "file_prefix": "n1_refine_formal",
+  "start_utc": "2026-12-08T17:55:46Z",
+  "end_utc": "2026-12-08T17:56:27Z",
+  "config": {
+    "stage": "formal",
+    "model": "asym_g2",
+    "seed": 96000000,
+    "start_fraction": 0.5,
+    "arm_seed_offset": 30,
+    "repeats": {
+      "1000000": 180
+    },
+    "lengths": {
+      "1000000": [
+        22900,
+        23700,
+        24500
+      ]
+    },
+    "pilot_run": "n1_refine_pilot_run.json",
+    "largest_pilot_time": 1000000,
+    "estimate_seconds": 55,
+    "estimate_method": "Pilot CPU per parent and arm at matched t0, assume all parents qualify, divide by 10.534 active cores and add 20% and 2 s. Replays the parents."
+  },
+  "workers": 12,
+  "wall_seconds": 41.07517270906828,
+  "process_cpu_seconds": 465.17146199999996,
+  "work_seconds": 40.32407879107632,
+  "warmup_seconds": 0.7480416250182316,
+  "work_cpu_seconds": 464.422487,
+  "average_active_cores": 11.517249765486925,
+  "proposals": 2240297540,
+  "frozen_points": 317845032,
+  "proposals_per_work_second": 55557314.81448687,
+  "frozen_points_per_work_second": 7882263.935818388,
+  "total_points_per_work_second": 63439578.75030526,
+  "cells": {
+    "1000000": {
+      "attempted": 180,
+      "kept": 180,
+      "parent_cpu_seconds": 117.09177454100002,
+      "arm_cpu_seconds": 347.2959325770001,
+      "arms": 540
+    }
+  }
+}

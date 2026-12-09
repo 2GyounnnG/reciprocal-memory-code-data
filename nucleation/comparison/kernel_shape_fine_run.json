@@ -1,0 +1,232 @@
+{
+  "config": {
+    "block": "E5",
+    "stage": "fine",
+    "seed": 871700000,
+    "workers": 12,
+    "cells": [
+      {
+        "variant": "q2",
+        "model": "baseline",
+        "q": 2.0,
+        "t0": 1000000,
+        "y": 0.743442616770936,
+        "ell_star": 165545.3938416804,
+        "seed_index": 0,
+        "repeats": 24,
+        "lengths": [
+          97894,
+          103542,
+          105822,
+          108152,
+          110534,
+          112968,
+          115455,
+          117997,
+          120595,
+          123251,
+          125965,
+          128738,
+          136167
+        ],
+        "coarse_retention": {
+          "count": 24,
+          "n": 24,
+          "fraction": 1.0,
+          "wilson95": [
+            0.8620237953250198,
+            1.0
+          ]
+        },
+        "coarse_hits": [
+          0,
+          0,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "variant": "q2",
+        "model": "baseline",
+        "q": 2.0,
+        "t0": 100000,
+        "y": 0.743442616770936,
+        "ell_star": 23827.125689483924,
+        "seed_index": 1,
+        "repeats": 24,
+        "lengths": [
+          13980,
+          14787,
+          15113,
+          15445,
+          15785,
+          16133,
+          16488,
+          16851,
+          17222,
+          17602,
+          17989,
+          18385,
+          19446
+        ],
+        "coarse_retention": {
+          "count": 24,
+          "n": 24,
+          "fraction": 1.0,
+          "wilson95": [
+            0.8620237953250198,
+            1.0
+          ]
+        },
+        "coarse_hits": [
+          0,
+          2,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "variant": "q2",
+        "model": "baseline",
+        "q": 2.0,
+        "t0": 10000,
+        "y": 0.743442616770936,
+        "ell_star": 3497.4916450960786,
+        "seed_index": 2,
+        "repeats": 24,
+        "lengths": [
+          1700,
+          1798,
+          1838,
+          1878,
+          1919,
+          1962,
+          2005,
+          2049,
+          2094,
+          2140,
+          2187,
+          2236,
+          2365
+        ],
+        "coarse_retention": {
+          "count": 24,
+          "n": 24,
+          "fraction": 1.0,
+          "wilson95": [
+            0.8620237953250198,
+            1.0
+          ]
+        },
+        "coarse_hits": [
+          0,
+          18,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      }
+    ],
+    "planned_utc": "2026-12-08T23:15:46.937Z",
+    "excluded": [
+      {
+        "cell": "q0p5/1000000",
+        "retention": {
+          "count": 0,
+          "n": 24,
+          "fraction": 0.0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ]
+        },
+        "reason": "retention < 20%"
+      },
+      {
+        "cell": "q0p5/100000",
+        "retention": {
+          "count": 0,
+          "n": 24,
+          "fraction": 0.0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ]
+        },
+        "reason": "retention < 20%"
+      },
+      {
+        "cell": "q0p5/10000",
+        "retention": {
+          "count": 0,
+          "n": 24,
+          "fraction": 0.0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ]
+        },
+        "reason": "retention < 20%"
+      }
+    ]
+  },
+  "cells": {
+    "q2/1000000": {
+      "attempted": 24,
+      "kept": 24,
+      "arms": 312,
+      "proposals": 1044709464,
+      "frozen_points": 145668356,
+      "wall_seconds": 9.886871541035362,
+      "work_seconds": 8.917503208038397,
+      "work_cpu_seconds": 101.816157,
+      "parent_cost": 7.674305497000001,
+      "arm_cost": 94.13952550999997
+    },
+    "q2/100000": {
+      "attempted": 24,
+      "kept": 24,
+      "arms": 312,
+      "proposals": 98868041,
+      "frozen_points": 19210461,
+      "wall_seconds": 0.9780550410505384,
+      "work_seconds": 0.9780550410505384,
+      "work_cpu_seconds": 10.508941000000007,
+      "parent_cost": 0.8620925019999959,
+      "arm_cost": 9.64559601899999
+    },
+    "q2/10000": {
+      "attempted": 24,
+      "kept": 24,
+      "arms": 312,
+      "proposals": 9481841,
+      "frozen_points": 2252990,
+      "wall_seconds": 0.11422395787667483,
+      "work_seconds": 0.11422395787667483,
+      "work_cpu_seconds": 1.067228,
+      "parent_cost": 0.09523179199999987,
+      "arm_cost": 0.9708204970000409
+    }
+  },
+  "batches": 6,
+  "wall_seconds": 10.979150539962575,
+  "work_seconds": 10.00978220696561,
+  "work_cpu_seconds": 113.392326,
+  "compiled_seconds": 0.9693683329969645,
+  "start_utc": "2026-12-08T23:15:47.307Z",
+  "end_utc": "2026-12-08T23:15:58.272Z",
+  "last_invocation": {
+    "start_utc": "2026-12-08T23:15:47.307Z",
+    "end_utc": "2026-12-08T23:15:58.274Z",
+    "wall_seconds": 10.985148040927015,
+    "cpu_seconds": 114.365457
+  }
+}
