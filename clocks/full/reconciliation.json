@@ -1,0 +1,33 @@
+{
+  "rule": "c is the average wall time of the first 8 attempts, including interrupted attempts",
+  "aggregate_B_thread_seconds": 1440,
+  "corrections": [
+    {
+      "cell": "equal_sym_M32",
+      "first_8_reps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "old_selection": "first 8 fully completed pilot-tagged paths",
+      "old_c": 28.632764838375,
+      "corrected_c": 40.050413760125,
+      "old_target_N": 50,
+      "corrected_target_N": 35,
+      "attempted_paths": 29,
+      "fully_observed_paths": 17,
+      "extra_pilot_tagged_attempts_after_first_8": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "cell_status": "cell_budget_exhausted"
+    }
+  ]
+}

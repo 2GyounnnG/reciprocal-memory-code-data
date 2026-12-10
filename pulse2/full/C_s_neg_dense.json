@@ -1,0 +1,91 @@
+{
+  "start_utc": "Wed Dec  9 22:45:18 UTC 2026",
+  "end_utc": "Wed Dec  9 22:45:34 UTC 2026",
+  "wall_seconds": 15.575657916953787,
+  "thresholds": [
+    {
+      "step": 0.01,
+      "endpoint": "T10",
+      "changes": [
+        {
+          "w": 0.805649823468463,
+          "direction": "up",
+          "bracket": [
+            0.8056,
+            0.8058
+          ]
+        }
+      ]
+    },
+    {
+      "step": 0.01,
+      "endpoint": "T100",
+      "changes": [
+        {
+          "w": 0.8056498231008062,
+          "direction": "up",
+          "bracket": [
+            0.8056,
+            0.8058
+          ]
+        }
+      ]
+    },
+    {
+      "step": 0.005,
+      "endpoint": "T10",
+      "changes": [
+        {
+          "w": 0.8056681895045525,
+          "direction": "up",
+          "bracket": [
+            0.8056,
+            0.8058
+          ]
+        }
+      ]
+    },
+    {
+      "step": 0.005,
+      "endpoint": "T100",
+      "changes": [
+        {
+          "w": 0.8056681887864994,
+          "direction": "up",
+          "bracket": [
+            0.8056,
+            0.8058
+          ]
+        }
+      ]
+    },
+    {
+      "step": 0.0025,
+      "endpoint": "T10",
+      "changes": [
+        {
+          "w": 0.8056755910386423,
+          "direction": "up",
+          "bracket": [
+            0.8056,
+            0.8058
+          ]
+        }
+      ]
+    },
+    {
+      "step": 0.0025,
+      "endpoint": "T100",
+      "changes": [
+        {
+          "w": 0.8056755914635093,
+          "direction": "up",
+          "bracket": [
+            0.8056,
+            0.8058
+          ]
+        }
+      ]
+    }
+  ]
+}

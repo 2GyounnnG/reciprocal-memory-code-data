@@ -1,0 +1,94 @@
+{
+  "retention": [
+    {
+      "cell": "A_100000",
+      "hits": 172,
+      "denominator": 180,
+      "proportion": 0.9555555555555556,
+      "lo95": 0.9222222222222223,
+      "hi95": 0.9833333333333333,
+      "bootstrap_valid": 2000
+    },
+    {
+      "cell": "A_1000000",
+      "hits": 180,
+      "denominator": 180,
+      "proportion": 1.0,
+      "lo95": 1.0,
+      "hi95": 1.0,
+      "bootstrap_valid": 2000
+    }
+  ],
+  "runs": [
+    {
+      "start_utc": "Wed Dec  9 22:43:19 UTC 2026",
+      "end_utc": "Wed Dec  9 22:47:34 UTC 2026",
+      "wall_seconds": 254.3586601660354,
+      "cpu_seconds": 2791.157669
+    }
+  ],
+  "stages": [
+    {
+      "cell": "-",
+      "kind": "setup",
+      "wall_seconds": 1.7732408749870956,
+      "cpu_seconds": 1.6975949999999997
+    },
+    {
+      "cell": "A_100000",
+      "kind": "branch",
+      "wall_seconds": 20.884656042209826,
+      "cpu_seconds": 216.22236700000002
+    },
+    {
+      "cell": "A_100000",
+      "kind": "parent",
+      "wall_seconds": 0.7828369149938226,
+      "cpu_seconds": 5.984084
+    },
+    {
+      "cell": "A_1000000",
+      "kind": "branch",
+      "wall_seconds": 225.08938716491684,
+      "cpu_seconds": 2507.7024250000004
+    },
+    {
+      "cell": "A_1000000",
+      "kind": "parent",
+      "wall_seconds": 5.738028667052276,
+      "cpu_seconds": 59.49641900000003
+    }
+  ],
+  "refinements": {
+    "A_100000": {
+      "end_utc": "Wed Dec  9 22:43:43 UTC 2026",
+      "extra_arms": 0,
+      "refine_estimate": 0.0
+    },
+    "A_1000000": {
+      "end_utc": "Wed Dec  9 22:47:34 UTC 2026",
+      "extra_arms": 0,
+      "refine_estimate": 0.0
+    }
+  },
+  "analysis_executions": [
+    {
+      "start_utc": "Wed Dec  9 22:47:48 UTC 2026",
+      "end_utc": "Wed Dec  9 22:49:12 UTC 2026",
+      "wall_seconds": 84.90006850007921
+    },
+    {
+      "start_utc": "Wed Dec  9 22:50:30 UTC 2026",
+      "end_utc": "Wed Dec  9 22:50:49 UTC 2026",
+      "wall_seconds": 19.110697834054008
+    },
+    {
+      "start_utc": "Wed Dec  9 22:52:48 UTC 2026",
+      "end_utc": "Wed Dec  9 22:53:07 UTC 2026",
+      "wall_seconds": 18.849636708036996
+    }
+  ],
+  "analysis_wall_seconds": 122.86040304217022,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 1202629011
+}

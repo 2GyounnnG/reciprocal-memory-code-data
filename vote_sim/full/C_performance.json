@@ -1,0 +1,18 @@
+{
+  "start_utc": "Thu Dec 10 04:29:00 UTC 2026",
+  "end_utc": "Thu Dec 10 04:29:47 UTC 2026",
+  "wall_s": 46.66381029097829,
+  "process_cpu_s": 124.449013,
+  "workers": 8,
+  "logical_cpus": 14,
+  "production_seed_offset": 100000,
+  "total_cells": 28,
+  "completed_cells": 28,
+  "votes": 2222254384,
+  "votes_per_wall_s": 47622651.68966791,
+  "cpu_cores": 2.66692780173719,
+  "production_paths": 5600,
+  "calibration_paths": 96,
+  "switch_cutoff_count": 0,
+  "unusable_cells": 0
+}

@@ -1,0 +1,15 @@
+cell,member,direction,y,status,attempted_parents,kept_parents,branches,lengths,lengths_complete
+baseline_1_to_2,baseline,1_to_2,0.743442616770936,complete,192,192,3648,19,19
+baseline_2_to_1,baseline,2_to_1,0.8694031799277457,complete,192,189,3591,19,19
+right_1_1_to_2,right_1,1_to_2,0.6800000000000002,complete,192,192,3648,19,19
+right_1_2_to_1,right_1,2_to_1,0.8694031799277457,complete,192,191,3629,19,19
+right_2_1_to_2,right_2,1_to_2,0.71,complete,192,192,3648,19,19
+right_2_2_to_1,right_2,2_to_1,0.8694031799277457,complete,192,186,3534,19,19
+right_3_1_to_2,right_3,1_to_2,0.7699999999999999,complete,192,190,3610,19,19
+right_3_2_to_1,right_3,2_to_1,0.8694031799277457,complete,192,186,3534,19,19
+right_4_1_to_2,right_4,1_to_2,0.79,complete,192,191,3629,19,19
+right_4_2_to_1,right_4,2_to_1,0.8694031799277457,complete,192,186,3534,19,19
+left_1_1_to_2,left_1,1_to_2,0.7434426167709361,complete,192,192,3648,19,19
+left_1_2_to_1,left_1,2_to_1,0.8599999999999987,complete,192,186,3534,19,19
+left_2_1_to_2,left_2,1_to_2,0.7434426167709361,complete,192,191,3629,19,19
+left_2_2_to_1,left_2,2_to_1,0.84,complete,192,188,3572,19,19

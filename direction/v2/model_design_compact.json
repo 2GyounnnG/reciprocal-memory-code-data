@@ -1,0 +1,328 @@
+{
+  "figure3_four_shape_differences_on_j1_ju": [
+    {
+      "drift_sup_abs_change_on_j1_ju": 0.0004174592584377801,
+      "k_minus_sup_abs_change_on_j1_ju": 0.00020872962921889004,
+      "k_plus_sup_abs_change_on_j1_ju": 0.00020872962921889004,
+      "name": "E3.s_pos",
+      "unstable_root_slope_change": 0.009204908603483997
+    },
+    {
+      "drift_sup_abs_change_on_j1_ju": 0.0,
+      "k_minus_sup_abs_change_on_j1_ju": 0.0,
+      "k_plus_sup_abs_change_on_j1_ju": 0.0,
+      "name": "E3.baseline",
+      "unstable_root_slope_change": 0.0
+    },
+    {
+      "drift_sup_abs_change_on_j1_ju": 0.0008127439600015829,
+      "k_minus_sup_abs_change_on_j1_ju": 0.00040637198000079144,
+      "k_plus_sup_abs_change_on_j1_ju": 0.00040637198000079144,
+      "name": "E3.s_neg_single",
+      "unstable_root_slope_change": -0.016479198636512482
+    },
+    {
+      "drift_sup_abs_change_on_j1_ju": 0.0008751414910089794,
+      "k_minus_sup_abs_change_on_j1_ju": 0.0004375707455044897,
+      "k_plus_sup_abs_change_on_j1_ju": 0.0004375707455044897,
+      "name": "E3.s_neg",
+      "unstable_root_slope_change": -0.019296727230340593
+    }
+  ],
+  "left_supported_mirror_family": [
+    {
+      "changed_direction": "2_to_1",
+      "epsilon": 0.0967442897697785,
+      "local_minima_1to2": [
+        {
+          "mc": 0.9558985428858395,
+          "y": 0.7434426167709361
+        }
+      ],
+      "local_minima_2to1": [
+        {
+          "mc": -1.038146585254445,
+          "y": 0.8599999999999987
+        }
+      ],
+      "mc_1to2": 0.9558985428858395,
+      "mc_2to1": -1.038146585254445,
+      "name": "left_1",
+      "root_slopes": [
+        0.1485464170555294,
+        2.134802884237362,
+        0.04605972338719566
+      ],
+      "roots": [
+        -2.200990846067549,
+        -0.17057330774603466,
+        2.87089608045836
+      ],
+      "support": [
+        -2.0994699691514733,
+        -0.2720941846621104
+      ],
+      "unstable_root_slope_change": 0.0,
+      "verification": {
+        "derivative_lower_bound": 0.18031354994104015,
+        "derivative_sample_minimum": 0.18031371376111507,
+        "global_rate_lower_bound": 0.36787944117144233,
+        "global_rate_upper_bound": 3.261938194150854,
+        "partition_cells": 3000,
+        "rate_lower_bound": 0.45466175703977374,
+        "rate_upper_bound": 2.6390606937631254
+      },
+      "y_1to2": 0.7434426167709361,
+      "y_2to1": 0.8599999999999987
+    },
+    {
+      "changed_direction": "2_to_1",
+      "epsilon": 0.2964206494700003,
+      "local_minima_1to2": [
+        {
+          "mc": 0.9558985428858395,
+          "y": 0.7434426167709361
+        }
+      ],
+      "local_minima_2to1": [
+        {
+          "mc": -1.0824966954073787,
+          "y": 0.84
+        }
+      ],
+      "mc_1to2": 0.9558985428858395,
+      "mc_2to1": -1.0824966954073787,
+      "name": "left_2",
+      "root_slopes": [
+        0.1485464170555294,
+        2.134802884237362,
+        0.04605972338719566
+      ],
+      "roots": [
+        -2.200990846067549,
+        -0.17057330774603466,
+        2.87089608045836
+      ],
+      "support": [
+        -2.0994699691514733,
+        -0.2720941846621104
+      ],
+      "unstable_root_slope_change": 0.0,
+      "verification": {
+        "derivative_lower_bound": 0.09695480143363469,
+        "derivative_sample_minimum": 0.09980540313922026,
+        "global_rate_lower_bound": 0.36787944117144233,
+        "global_rate_upper_bound": 3.261938194150854,
+        "partition_cells": 3000,
+        "rate_lower_bound": 0.4284563172915788,
+        "rate_upper_bound": 2.6390606937631254
+      },
+      "y_1to2": 0.7434426167709361,
+      "y_2to1": 0.84
+    }
+  ],
+  "model": {
+    "Phi0": 1,
+    "a0": "1.2*exp(tanh(x)) + exp(-tanh(x))",
+    "bump": "exp(4 - 1/(u*(1-u))) for 0<u<1; zero otherwise",
+    "f0": "1.2*exp(tanh(x)) - exp(-tanh(x))",
+    "k_minus0": 1.0,
+    "k_plus0": 1.2,
+    "outer_root_slopes": [
+      0.1485464170555294,
+      0.04605972338719566
+    ],
+    "perturbation": "f_epsilon = f0 + epsilon*(f0-x)*bump",
+    "rates": "k_plus=(a0+f_epsilon)/2; k_minus=(a0-f_epsilon)/2",
+    "roots": [
+      -2.200990846067549,
+      -0.17057330774603466,
+      2.87089608045836
+    ],
+    "support_fraction_of_interval": 0.05,
+    "unstable_root_slope": 2.134802884237362
+  },
+  "right_supported_family": [
+    {
+      "changed_direction": "1_to_2",
+      "epsilon": 0.4211207392053945,
+      "local_minima_1to2": [
+        {
+          "mc": 0.7675034657220797,
+          "y": 0.6800000000000002
+        }
+      ],
+      "local_minima_2to1": [
+        {
+          "mc": -0.9893670669427997,
+          "y": 0.8694031799277457
+        }
+      ],
+      "mc_1to2": 0.7675034657220797,
+      "mc_2to1": -0.9893670669427997,
+      "name": "right_1",
+      "root_slopes": [
+        0.1485464170555294,
+        2.134802884237362,
+        0.04605972338719566
+      ],
+      "roots": [
+        -2.200990846067549,
+        -0.17057330774603466,
+        2.87089608045836
+      ],
+      "support": [
+        -0.14057330774603466,
+        1.5
+      ],
+      "unstable_root_slope_change": 0.0,
+      "verification": {
+        "derivative_lower_bound": 0.03655094846455392,
+        "derivative_sample_minimum": 0.053553648206198234,
+        "global_rate_lower_bound": 0.31376746615805273,
+        "global_rate_upper_bound": 3.261938194150854,
+        "partition_cells": 3000,
+        "rate_lower_bound": 0.31376746615805273,
+        "rate_upper_bound": 2.9699510782655363
+      },
+      "y_1to2": 0.6800000000000002,
+      "y_2to1": 0.8694031799277457
+    },
+    {
+      "changed_direction": "1_to_2",
+      "epsilon": 0.22493128212191205,
+      "local_minima_1to2": [
+        {
+          "mc": 0.7981664305849135,
+          "y": 0.71
+        }
+      ],
+      "local_minima_2to1": [
+        {
+          "mc": -0.9893670669427997,
+          "y": 0.8694031799277457
+        }
+      ],
+      "mc_1to2": 0.7981664305849135,
+      "mc_2to1": -0.9893670669427997,
+      "name": "right_2",
+      "root_slopes": [
+        0.1485464170555294,
+        2.134802884237362,
+        0.04605972338719566
+      ],
+      "roots": [
+        -2.200990846067549,
+        -0.17057330774603466,
+        2.87089608045836
+      ],
+      "support": [
+        -0.14057330774603466,
+        1.5
+      ],
+      "unstable_root_slope_change": 0.0,
+      "verification": {
+        "derivative_lower_bound": 0.5565700269541228,
+        "derivative_sample_minimum": 0.5680227926954791,
+        "global_rate_lower_bound": 0.36787944117144233,
+        "global_rate_upper_bound": 3.261938194150854,
+        "partition_cells": 3000,
+        "rate_lower_bound": 0.39768810693964846,
+        "rate_upper_bound": 2.9699510782655363
+      },
+      "y_1to2": 0.71,
+      "y_2to1": 0.8694031799277457
+    },
+    {
+      "changed_direction": "1_to_2",
+      "epsilon": -0.28097505240923787,
+      "local_minima_1to2": [
+        {
+          "mc": 0.6967110190727783,
+          "y": 0.7699999999999999
+        }
+      ],
+      "local_minima_2to1": [
+        {
+          "mc": -0.9893670669427997,
+          "y": 0.8694031799277457
+        }
+      ],
+      "mc_1to2": 0.6967110190727783,
+      "mc_2to1": -0.9893670669427997,
+      "name": "right_3",
+      "root_slopes": [
+        0.1485464170555294,
+        2.134802884237362,
+        0.04605972338719566
+      ],
+      "roots": [
+        -2.200990846067549,
+        -0.17057330774603466,
+        2.87089608045836
+      ],
+      "support": [
+        -0.018499838335814922,
+        2.7188226110481404
+      ],
+      "unstable_root_slope_change": 0.0,
+      "verification": {
+        "derivative_lower_bound": 0.049195686359134266,
+        "derivative_sample_minimum": 0.06217879138855433,
+        "global_rate_lower_bound": 0.3645614348641774,
+        "global_rate_upper_bound": 3.261938194150854,
+        "partition_cells": 3000,
+        "rate_lower_bound": 0.3645614348641774,
+        "rate_upper_bound": 3.2403111595483662
+      },
+      "y_1to2": 0.7699999999999999,
+      "y_2to1": 0.8694031799277457
+    },
+    {
+      "changed_direction": "1_to_2",
+      "epsilon": -0.27988978619005894,
+      "local_minima_1to2": [
+        {
+          "mc": 0.6401971043830166,
+          "y": 0.79
+        }
+      ],
+      "local_minima_2to1": [
+        {
+          "mc": -0.9893670669427997,
+          "y": 0.8694031799277457
+        }
+      ],
+      "mc_1to2": 0.6401971043830166,
+      "mc_2to1": -0.9893670669427997,
+      "name": "right_4",
+      "root_slopes": [
+        0.1485464170555294,
+        2.134802884237362,
+        0.04605972338719566
+      ],
+      "roots": [
+        -2.200990846067549,
+        -0.17057330774603466,
+        2.87089608045836
+      ],
+      "single_minimum_design_status": "numeric: exactly one local minimum detected by the deterministic dense-grid bracket scan; not an interval-certified critical-point count",
+      "support": [
+        -0.16957330774603466,
+        2.3
+      ],
+      "unstable_root_slope_change": 0.0,
+      "verification": {
+        "derivative_lower_bound": 0.12940256446958706,
+        "derivative_sample_minimum": 0.20034258865867616,
+        "global_rate_lower_bound": 0.36787944117144233,
+        "global_rate_upper_bound": 3.261938194150854,
+        "partition_cells": 3000,
+        "rate_lower_bound": 0.369515741905575,
+        "rate_upper_bound": 3.203374730979331
+      },
+      "y_1to2": 0.79,
+      "y_2to1": 0.8694031799277457
+    }
+  ]
+}

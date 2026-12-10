@@ -1,0 +1,11 @@
+{
+  "start_utc": "Thu Dec 10 04:29:00 UTC 2026",
+  "end_utc": "Thu Dec 10 04:29:47 UTC 2026",
+  "wall_s": 46.66381029097829,
+  "process_cpu_s": 124.449013,
+  "workers": 8,
+  "logical_cpus": 14,
+  "production_seed_offset": 100000,
+  "total_cells": 28,
+  "completed_cells": 28
+}

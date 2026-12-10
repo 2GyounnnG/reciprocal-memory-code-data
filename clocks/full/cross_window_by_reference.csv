@@ -1,0 +1,17 @@
+model,recip_M,recip_H_reference,equal_M,equal_H_reference,absolute_log_reference_gap,note
+sym,5,85.06429508157984,4,99.37567976039308,0.15550003002839607,nearest unused equal-window source mean; no interpolation
+sym,7,163.00740895867057,6,300.85429428626344,0.6128304219015265,nearest unused equal-window source mean; no interpolation
+sym,10,377.01063710419425,8,847.5287806876289,0.8100513960109603,nearest unused equal-window source mean; no interpolation
+sym,14,1016.640815828041,12,6046.864849187935,1.7830360564078827,nearest unused equal-window source mean; no interpolation
+sym,20,3642.3225201845444,16,38417.54962268466,2.355892843441418,nearest unused equal-window source mean; no interpolation
+sym,28,17101.76803672934,24,1489361.6427304964,4.466921027315877,nearest unused equal-window source mean; no interpolation
+sym,40,138200.634057971,32,48484847.484848484,5.860300105821743,nearest unused equal-window source mean; no interpolation
+sym,56,1590062.08436853,3,55.43580395674452,10.264057954395374,nearest unused equal-window source mean; no interpolation
+asym,5,54.14037557592963,4,63.34349569867473,0.15699200773366825,nearest unused equal-window source mean; no interpolation
+asym,7,91.51493160362212,6,155.2764271969211,0.5287047839250792,nearest unused equal-window source mean; no interpolation
+asym,10,180.33079911209768,8,358.5264335962481,0.6872094541054087,nearest unused equal-window source mean; no interpolation
+asym,14,377.31501736111113,12,1615.9638255698712,1.4546064253088693,nearest unused equal-window source mean; no interpolation
+asym,20,1000.736563876652,16,6227.997560975609,1.8283185696026538,nearest unused equal-window source mean; no interpolation
+asym,28,2996.7350332594233,24,100333.91666666667,3.5109804162487963,nearest unused equal-window source mean; no interpolation
+asym,40,12543.698412698413,3,38.5805466795472,5.784225522544389,nearest unused equal-window source mean; no interpolation
+asym,56,77813.90909090909,,,,no unused equal-window cell

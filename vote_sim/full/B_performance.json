@@ -1,0 +1,18 @@
+{
+  "start_utc": "Thu Dec 10 04:23:22 UTC 2026",
+  "last_sim_utc": "Thu Dec 10 04:42:10 UTC 2026",
+  "analysis_utc": "Thu Dec 10 04:42:55 UTC 2026",
+  "elapsed_to_last_sim_s": 1127.655877375044,
+  "active_batch_wall_s": 848.5402248742757,
+  "active_batch_cpu_s": 8291.417399,
+  "cpu_cores": 9.771389918761365,
+  "computed_votes": 91158742921,
+  "votes_per_active_s": 107430078.44384344,
+  "parent_screen_attempts": 2520,
+  "parent_wall_cutoff_rows": 0,
+  "parent_branch_cutoff_rows": 20,
+  "distinct_complete_branches": 71264,
+  "branch_wall_cutoff_rows": 20,
+  "branch_not_started_rows": 142,
+  "complete_cells": 14
+}

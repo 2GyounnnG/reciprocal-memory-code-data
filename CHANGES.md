@@ -1,5 +1,9 @@
 # Path changes
 
+## v1.1 (2026-12)
+
+Added data and code for failed-crossing counts, pulses at a prescribed release field, one-sided drift deformations, and the voting model; updated the Letter title; in direction/v2/verify_design.py the path of one input file was changed to the archive layout.
+
 85 edits across 26 source files. Line numbers refer to the corresponding original file. Source and staging paths are in `PROVENANCE.md`.
 
 ### `checks/phase_labels/bootstrap.py:10`
@@ -596,4 +600,3 @@
 -                if filename == "z0_cells" and row["round8_lo"]:
 +                if filename == "historical_audit" and row["round8_lo"]:
 ```
-

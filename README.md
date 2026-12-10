@@ -1,11 +1,13 @@
 # Code and data for the reciprocal-memory manuscripts
 
-- **Geometric Activation Exponents in Bistable Dynamics with Reciprocal Memory** (Letter), Ruiqi Wang and Jingtong Hu.
+- **Microscopic Fluctuations and Geometric Activation in Bistable Systems with Memory** (Letter), Ruiqi Wang and Jingtong Hu.
 - **Escape times and prescribed-event costs in bistable jump processes with reciprocal memory** (PRE), Ruiqi Wang and Jingtong Hu.
 
 ## Figures and tables
 
 From the archive root, run `python3 -B figures/make_figures.py`. The five PDFs and plot numbers are written under `figures/generated/`. The archived PDFs are in `figures/pdf/` and the reference numbers are in `figures/figure_numbers.json`. `inputs_sha256` keys in the reference JSON use the source paths listed in `PROVENANCE.md`. The keys in the regenerated JSON use archive paths.
+
+In version 1.1 of the manuscripts, the figures called "Letter Fig. 2", "Letter Fig. 3" and "Letter Fig. 4" below are Figs. 3, 4 and 5 of the PRE paper, and "PRE Table I/II/III" are PRE Tables II/III/IV.
 
 | Manuscript item | Archive files | Regeneration command or output |
 |---|---|---|
@@ -37,6 +39,21 @@ The parameters for the single-minimum shape `s_neg_single` were selected by a pa
 **Letter Fig. 4.** Both windows use the original rates. Stationary runs start empty, burn in, and label phases at grid times by comparing the smoothed field to the cores. The label changes when the smoothed field enters the other core. The stationary statistic pools the two directions and divides total labeled exposure by the number of observed exits. Its interval comes from resampling paths. The figure omits the first-segment-dominated reciprocal \(M=80\) and equal-weight \(M=48\) cells. Prepared runs start from the departing phase's lattice history, evolve at the original rates for at least \(3M\), and begin observation when the smoothed field is in the departing core. A preparation that changes phase is redrawn. Source exposure ends at the first phase change. Once the nominal span has elapsed, a return to the departing core also ends exposure. There are eight independent repeats of 512 source paths. Where plotted stationary and prepared estimates overlap, their difference is at most 1.5 combined standard errors.
 
 **Letter End Matter.** The occupation and simulation labels define different switching times. The paired check used eight paths per cell at \(M\le20\). In the 56 comparisons with an agreed starting phase and two uncensored times, the occupation rule gave a time 0–20.5 units later than the simulation rule, with a median delay of 8.5. In a frozen reference state the effective sample size scales as \(L^2\) for the reciprocal window and as \(M\) for the equal-weight window. In the archived symmetric-window comparison, the difference at equal effective sample size has opposite signs for the pointwise and smoothed fields at the eligible depths \(M\ge10\), and the same sign at \(M=5\) and 7. The manuscripts draw no conclusion from the matching.
+
+## Version 1.1 additions
+
+| Manuscript item | Archive files |
+|---|---|
+| Letter Fig. 1; PRE Table V (failed crossings, jump process) | `clocks/full/crossing_count_summaries.csv`, `clocks/full/time_summaries.csv`; simulation `clocks/full/two_clocks_full.cpp`, `run_full.py`; analysis `analyze_full.py` |
+| Letter Fig. 3(a); PRE Table VI (pulses at a prescribed release field) | `pulse2/full/A_curves.csv`, `A_fits.csv` |
+| Letter Fig. 3(b); PRE Table II, column w_c (noiseless critical share by age) | `pulse2/full/C_thresholds.csv` |
+| Letter Fig. 3(c); PRE Table VII (one-sided drift deformations) | `pulse2/full/B_v2_fits.csv`, `B_v2_plan.json` (`deterministic_anchors`), `direction/v2/model_design_compact.json` |
+| Letter Fig. 4(a); PRE Table VIII (failed crossings, voting model) | `vote_sim/full/C_failures.csv`, `C_times.csv` |
+| Letter Fig. 4(b); PRE Tables IX and X (voting-model pulses) | `vote_sim/full/B1_thresholds.csv`, `B2_thresholds.csv`, `B3_thresholds.csv`, `B_arm_proportions.csv`; design `vote_theory/vote_design.json` |
+
+Run python3 -B figures/make_figures_v2.py from the archive root; it rewrites figures/pdf/figL*.pdf and figures/figure_numbers_v2.json.
+
+The simulation and analysis scripts under clocks/, pulse2/ and vote_sim/ are archived as they were run in the authors' workspace. Some of them import modules or read inputs by workspace paths (for example work/release/nucleation/..., which is nucleation/... in this archive) and write reports in Chinese. From the archive root, the checked entry points are figures/make_figures_v2.py, vote_theory/verify_vote_design.py and direction/v2/verify_design.py; in the last one the path of one input file was changed to the archive layout.
 
 ## Environment
 
